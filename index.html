@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Farmácia Medical Farma - Cuidando da sua saúde em Soure</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-container-lowest": "#ffffff", primary: "#0059bb", "inverse-surface": "#2d3135", "inverse-on-surface": "#eef1f6", "surface-variant": "#e0e3e8", "on-primary-container": "#fefcff", "surface-container-low": "#f1f4f9", error: "#ba1a1a", outline: "#717786", "surface-container": "#ebeef3", "on-primary-fixed": "#001a41", "on-primary-fixed-variant": "#004493", "surface-bright": "#f7f9ff", "tertiary-fixed-dim": "#3cd7ff", "secondary-container": "#d73b00", secondary: "#ac2d00", "on-background": "#181c20", "on-secondary-fixed": "#3b0900", "tertiary-container": "#007f9a", "primary-fixed": "#d8e2ff", "on-error": "#ffffff", "surface-dim": "#d7dadf", "on-primary": "#ffffff", "on-tertiary-container": "#fafdff", "on-secondary": "#ffffff", "error-container": "#ffdad6", "on-surface-variant": "#414754", "on-tertiary": "#ffffff", "surface-container-highest": "#e0e3e8", "on-surface": "#181c20", surface: "#f7f9ff", "outline-variant": "#c1c6d7", "surface-tint": "#005bc0", "tertiary-fixed": "#b4ebff", "surface-container-high": "#e5e8ee", "primary-container": "#0070ea", "on-secondary-fixed-variant": "#872200", tertiary: "#00657a", "on-tertiary-fixed": "#001f27", "on-secondary-container": "#fffbff", "on-error-container": "#93000a", "secondary-fixed": "#ffdbd1", "inverse-primary": "#adc7ff", "primary-fixed-dim": "#adc7ff", "secondary-fixed-dim": "#ffb5a0", background: "#f7f9ff", "on-tertiary-fixed-variant": "#004e5f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, fontFamily: {"headline-md": ["Plus Jakarta Sans"], "label-bold": ["Manrope"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-sm": ["Manrope"], "body-md": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], headline: ["Plus Jakarta Sans"], display: ["Plus Jakarta Sans"], body: ["Manrope"], label: ["Manrope"]}, fontSize: {"headline-md": ["28px", {lineHeight: "34px", fontWeight: "600"}], "label-bold": ["14px", {lineHeight: "20px", fontWeight: "700"}], "headline-lg-mobile": ["30px", {lineHeight: "36px", fontWeight: "700"}], "label-sm": ["12px", {lineHeight: "16px", fontWeight: "500"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "headline-lg": ["40px", {lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}]}}}};</script>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+        body { overflow-x: hidden; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .whatsapp-float{animation:pulse 2s infinite;}
+@keyframes pulse{0%{transform:scale(1);}50%{transform:scale(1.08);}100%{transform:scale(1);}}
+.container-custom {
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+        }
+    
+.whatsapp-btn{
+    animation: whatsappPulse 2s infinite;
+    transition: all .3s ease;
+}
+.whatsapp-btn:hover{
+    transform: translateY(-4px) scale(1.05);
+}
+@keyframes whatsappPulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,.7);}
+    70%{box-shadow:0 0 0 18px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+</style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest shadow-sm">
+<div class="flex justify-between items-center w-full px-5 md:px-12 py-4 container-custom">
+<div class="flex items-center gap-4"><a href="#" class="flex items-center"><img alt="Logo Farmácia Medical Farma" class="h-12 md:h-16 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0oMHRzfkDMozxy2UPoQh69GlicatNO9LiHYEkgU7AdBH-bWM8U4f8-Kx9tdNjR6BGE-dxj-tGKzsekRN4pJJFVllq49EMAXLyhGn3kyw_v5dxse9-nV_ilEP9bcTADC9Q2-CvapgkiG1Od7x5-JvurWa0jZeDT5RqkPTLZxZce1TgXiUjiZUQBHplFBBmhkLfvHWPElCCvCetP2CScsPUOdRmd5vl3Ff9SM-RMPE9KCQ8QmV8DEnaGfPDf6Q2iBdcXZKb9dJE_ApcbQ"></a></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-bold text-label-bold transition-colors duration-200" href="#">Início</a>
+<a class="text-on-surface-variant font-medium font-label-bold text-label-bold hover:text-primary transition-colors duration-200" href="#servicos">Serviços</a>
+<a class="text-on-surface-variant font-medium font-label-bold text-label-bold hover:text-primary transition-colors duration-200" href="#contato">Contato</a>
+<a class="text-on-surface-variant font-medium font-label-bold text-label-bold hover:text-primary transition-colors duration-200" href="#delivery">Delivery</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="hidden sm:flex items-center gap-2 px-6 py-3 bg-[#25D366] whatsapp-btn rounded-full text-white font-label-bold text-label-bold cursor-pointer active:scale-95 transition-transform duration-150 whatsapp-btn"><svg fill="#FFFFFF" viewBox="0 0 24 24" width="24" height="24" class="w-5 h-5"><path d="M 12.011719 2 C 6.5057187 2 2.0234844 6.478375 2.0214844 11.984375 C 2.0204844 13.744375 2.4814687 15.462563 3.3554688 16.976562 L 2 22 L 7.2324219 20.763672 C 8.6914219 21.559672 10.333859 21.977516 12.005859 21.978516 L 12.009766 21.978516 C 17.514766 21.978516 21.995047 17.499141 21.998047 11.994141 C 22.000047 9.3251406 20.962172 6.8157344 19.076172 4.9277344 C 17.190172 3.0407344 14.683719 2.001 12.011719 2 z M 12.009766 4 C 14.145766 4.001 16.153109 4.8337969 17.662109 6.3417969 C 19.171109 7.8517969 20.000047 9.8581875 19.998047 11.992188 C 19.996047 16.396187 16.413812 19.978516 12.007812 19.978516 C 10.674812 19.977516 9.3544062 19.642812 8.1914062 19.007812 L 7.5175781 18.640625 L 6.7734375 18.816406 L 4.8046875 19.28125 L 5.2851562 17.496094 L 5.5019531 16.695312 L 5.0878906 15.976562 C 4.3898906 14.768562 4.0204844 13.387375 4.0214844 11.984375 C 4.0234844 7.582375 7.6067656 4 12.009766 4 z M 8.4765625 7.375 C 8.3095625 7.375 8.0395469 7.4375 7.8105469 7.6875 C 7.5815469 7.9365 6.9355469 8.5395781 6.9355469 9.7675781 C 6.9355469 10.995578 7.8300781 12.182609 7.9550781 12.349609 C 8.0790781 12.515609 9.68175 15.115234 12.21875 16.115234 C 14.32675 16.946234 14.754891 16.782234 15.212891 16.740234 C 15.670891 16.699234 16.690438 16.137687 16.898438 15.554688 C 17.106437 14.971687 17.106922 14.470187 17.044922 14.367188 C 16.982922 14.263188 16.816406 14.201172 16.566406 14.076172 C 16.317406 13.951172 15.090328 13.348625 14.861328 13.265625 C 14.632328 13.182625 14.464828 13.140625 14.298828 13.390625 C 14.132828 13.640625 13.655766 14.201187 13.509766 14.367188 C 13.363766 14.534188 13.21875 14.556641 12.96875 14.431641 C 12.71875 14.305641 11.914938 14.041406 10.960938 13.191406 C 10.218937 12.530406 9.7182656 11.714844 9.5722656 11.464844 C 9.4272656 11.215844 9.5585938 11.079078 9.6835938 10.955078 C 9.7955938 10.843078 9.9316406 10.663578 10.056641 10.517578 C 10.180641 10.371578 10.223641 10.267562 10.306641 10.101562 C 10.389641 9.9355625 10.347156 9.7890625 10.285156 9.6640625 C 10.223156 9.5390625 9.737625 8.3065 9.515625 7.8125 C 9.328625 7.3975 9.131125 7.3878594 8.953125 7.3808594 C 8.808125 7.3748594 8.6425625 7.375 8.4765625 7.375 z"></path></svg><span class="">WhatsApp</span></a>
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<header class="relative min-h-[90vh] flex items-center pt-24 pb-16 overflow-hidden bg-surface-container-low">
+<div class="absolute top-20 right-[-5%] w-1/3 opacity-20 pointer-events-none animate-float">
+<img alt="Pill Decoration" class="w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0mbeQ7Q8kDrTOU4UhI4O4mZzukG4DgJ-R0PFWkCvOAp9JzBbK3WvuR32ILOlbVR-vc6ihVuA_5OIZjICpGScRUX-UU4dtAjcUVzMqRj-7Dnsr2f3uSNP8Ix_Cw_ZluIwsbCxIJOy4xiLT-YUd-O--0TFM6A1fnppG0SOpt5rDh0r-9tCV0NVxNBOjzuCDWzkZwcSiIFyl9EKBbs92aDZN7aLDVXltieL5kugsAy1OjbJAq3c7JrU0VNU3bxMDL4IzQ4iaHfdYcPU">
+</div>
+<div class="absolute bottom-10 left-10 w-16 opacity-30 animate-pulse">
+<img alt="Sparkle Decoration" class="w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjuve74ReB8rqz6AyZ9QXnhZs5XDHfBfqqjd4btj9mmiFBwGtVHa0Qk2xQn-8QLYJJExsEO9YEa3jq3yltW19M7l1OQcA6ppnVc1ja1XhTlZJMOq37OQJWjUivwCBM3uCeBbwbDiaPburThK5jKSZxL1YzGeeKM96KJkxTQyZbFRc4csooqnNAUcR_QQaBggmgMD0m0nB9HV9tBo-3igA3uLNqsbM1RFzy-nlmn2tlvtPQcEXt2gmm8nfJQidriXqBtfCg-ehrdBY">
+</div>
+<div class="container-custom px-5 md:px-12 w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative z-10">
+<div class="space-y-6 text-center md:text-left">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy_pA0mSP5dcNIh8KcLpxZ3SkidJ0lTEwlSRvJVqJdKOt8wavBGvmB7QK6uVXiAbXKIS0KUu-MI3Kxu0oAERIMnI7WFUinFkElVI5xghC6PDI327GaOgzYpvaVBXFyRE1vymcY74JaVlPfznhwCFg4JRaumGwojc39m1EWxKs4FTEInX_CnEoMrjllFwT08wfOuK1WrczlSUQG6c06zPIpTqQ7mp_MGg2BCMjGiCIXn7XrkNhNsudszzlhkpWrdvwwafFRJQ1iZVg" alt="Farmácia Medical Farma Logo" class="w-auto object-contain mb-4 h-44 md:h-64 mx-auto md:mx-0">
+<div class="inline-flex items-center gap-2 bg-yellow-100 px-4 py-2 rounded-full text-yellow-700 font-bold mx-auto md:mx-0">
+<span>⭐⭐⭐⭐⭐ 5.0 no Google • Excelentes avaliações</span>
+</div>
+<div class="inline-flex items-center gap-2 bg-primary-fixed px-4 py-1.5 rounded-full text-on-primary-fixed font-label-bold text-label-sm mx-auto md:mx-0 mt-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+<span>Sua saúde em boas mãos</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface max-w-xl mx-auto md:mx-0">
+                    A Farmácia Mais Bem Avaliada de <span class="text-primary">Soure</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mx-auto md:mx-0">
+                    Medicamentos éticos, genéricos e similares, perfumaria, produtos infantis, higiene pessoal, aplicação de injetáveis e entrega rápida em toda Soure.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4 justify-center md:justify-start">
+<a href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="bg-[#25D366] hover:opacity-90 text-white px-12 py-5 rounded-2xl text-lg shadow-2xl font-label-bold text-label-bold flex items-center gap-2 shadow-lg transition-all hover:-translate-y-1 active:scale-95 whatsapp-btn"><svg fill="#FFFFFF" viewBox="0 0 24 24" width="24" height="24" class="w-6 h-6"><path d="M 12.011719 2 C 6.5057187 2 2.0234844 6.478375 2.0214844 11.984375 C 2.0204844 13.744375 2.4814687 15.462563 3.3554688 16.976562 L 2 22 L 7.2324219 20.763672 C 8.6914219 21.559672 10.333859 21.977516 12.005859 21.978516 L 12.009766 21.978516 C 17.514766 21.978516 21.995047 17.499141 21.998047 11.994141 C 22.000047 9.3251406 20.962172 6.8157344 19.076172 4.9277344 C 17.190172 3.0407344 14.683719 2.001 12.011719 2 z M 12.009766 4 C 14.145766 4.001 16.153109 4.8337969 17.662109 6.3417969 C 19.171109 7.8517969 20.000047 9.8581875 19.998047 11.992188 C 19.996047 16.396187 16.413812 19.978516 12.007812 19.978516 C 10.674812 19.977516 9.3544062 19.642812 8.1914062 19.007812 L 7.5175781 18.640625 L 6.7734375 18.816406 L 4.8046875 19.28125 L 5.2851562 17.496094 L 5.5019531 16.695312 L 5.0878906 15.976562 C 4.3898906 14.768562 4.0204844 13.387375 4.0214844 11.984375 C 4.0234844 7.582375 7.6067656 4 12.009766 4 z M 8.4765625 7.375 C 8.3095625 7.375 8.0395469 7.4375 7.8105469 7.6875 C 7.5815469 7.9365 6.9355469 8.5395781 6.9355469 9.7675781 C 6.9355469 10.995578 7.8300781 12.182609 7.9550781 12.349609 C 8.0790781 12.515609 9.68175 15.115234 12.21875 16.115234 C 14.32675 16.946234 14.754891 16.782234 15.212891 16.740234 C 15.670891 16.699234 16.690438 16.137687 16.898438 15.554688 C 17.106437 14.971687 17.106922 14.470187 17.044922 14.367188 C 16.982922 14.263188 16.816406 14.201172 16.566406 14.076172 C 16.317406 13.951172 15.090328 13.348625 14.861328 13.265625 C 14.632328 13.182625 14.464828 13.140625 14.298828 13.390625 C 14.132828 13.640625 13.655766 14.201187 13.509766 14.367188 C 13.363766 14.534188 13.21875 14.556641 12.96875 14.431641 C 12.71875 14.305641 11.914938 14.041406 10.960938 13.191406 C 10.218937 12.530406 9.7182656 11.714844 9.5722656 11.464844 C 9.4272656 11.215844 9.5585938 11.079078 9.6835938 10.955078 C 9.7955938 10.843078 9.9316406 10.663578 10.056641 10.517578 C 10.180641 10.371578 10.223641 10.267562 10.306641 10.101562 C 10.389641 9.9355625 10.347156 9.7890625 10.285156 9.6640625 C 10.223156 9.5390625 9.737625 8.3065 9.515625 7.8125 C 9.328625 7.3975 9.131125 7.3878594 8.953125 7.3808594 C 8.808125 7.3748594 8.6425625 7.375 8.4765625 7.375 z"></path></svg> Pedir pelo WhatsApp</a>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+<div class="bg-white p-4 rounded-xl shadow"><div class="text-2xl font-bold text-primary">★★★★★</div><div class="text-sm">Ótimas avaliações</div></div>
+<div class="bg-white p-4 rounded-xl shadow"><div class="text-2xl font-bold text-primary">+10 mil</div><div class="text-sm">Clientes atendidos</div></div>
+<div class="bg-white p-4 rounded-xl shadow"><div class="text-2xl font-bold text-primary">Entrega</div><div class="text-sm">Rápida em Soure</div></div>
+<div class="bg-white p-4 rounded-xl shadow"><div class="text-2xl font-bold text-primary">Farmacêutico</div><div class="text-sm">Sempre disponível</div></div>
+</div>
+</div>
+<div class="relative hidden md:block">
+
+<div class="aspect-square rounded-[40px] overflow-hidden shadow-2xl rotate-3 bg-primary-container">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA429px1njhDRJ6de-dAH4ZJtsvXYdHOjgX-n3zuuNEltS7RQLAwc_7AZxQJv4--CHdC_pFKH2HOMmcvlkX0_pWXQZzIShOJTAiu-TplEwMPnrBrRqTBnremmFCHuPZNH3Zjmx9-UavsalnYGvVfSZZLBTq2T0LEBOWV_JaxKKPBXbj8S8iVHOzvBF1PqJNegHahzkV_GZERsVdkY8OjlDUNSpyi3vJlY44BKdyr5lKEQx7AIGIUsLeJB7Ggfw3pWfOm0g4xnZ_Iyw">
+</div>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl shadow-xl border border-white/40 max-w-[240px]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">shapes</span>
+</div>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface">Delivery Rápido</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Em toda Soure</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<!-- Delivery Banner -->
+<section id="delivery" class="py-12 bg-primary">
+<div class="container-custom px-5 md:px-12">
+<div class="flex flex-col md:flex-row items-center justify-between gap-8 bg-on-primary-container p-8 md:p-12 rounded-[32px] shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary opacity-10 rounded-full blur-3xl"></div>
+<div class="flex flex-col md:flex-row items-center gap-6 md:gap-10 text-center md:text-left relative z-10">
+<div class="w-20 h-20 bg-secondary rounded-2xl flex items-center justify-center shadow-lg shadow-secondary/30">
+<span class="material-symbols-outlined text-on-secondary text-[48px]" style="font-variation-settings: 'FILL' 1;">electric_moped</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">ENTREGA RÁPIDA</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            WhatsApp direto para compras acima de <span class="text-secondary font-bold">R$ 10,00</span>.
+                        </p>
+</div>
+</div>
+<a href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="bg-secondary text-white font-label-bold text-label-bold px-10 py-5 rounded-full hover:shadow-xl transition-all hover:scale-105 active:scale-95 whitespace-nowrap">
+                    Fazer Pedido Agora
+                </a>
+</div>
+</div>
+</section>
+
+<!-- Services Section -->
+
+<section class="py-20 bg-white">
+<div class="container-custom px-5 md:px-12">
+<div class="text-center mb-16">
+<span class="text-primary font-bold uppercase">Tudo o que você precisa em um só lugar</span>
+<h2 class="text-4xl font-bold mt-4">Produtos e Serviços</h2>
+</div>
+<div class="grid md:grid-cols-4 gap-8">
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-lg"><h3 class="font-bold text-xl mb-3">Medicamentos</h3><p>Éticos, genéricos e similares.</p></div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-lg"><h3 class="font-bold text-xl mb-3">Linha Infantil</h3><p>Fraldas, fórmulas e cuidados para bebês.</p></div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-lg"><h3 class="font-bold text-xl mb-3">Higiene e Perfumaria</h3><p>Produtos para toda a família.</p></div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-lg"><h3 class="font-bold text-xl mb-3">Aplicação de Injetáveis</h3><p>Serviço profissional com segurança.</p></div>
+</div>
+</div>
+</section>
+<section id="servicos" class="py-24 bg-surface">
+<div class="container-custom px-5 md:px-12">
+<div class="text-center mb-16 space-y-4">
+<span class="text-primary font-label-bold text-label-bold uppercase tracking-widest">Nossos Serviços</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface">Muito além de uma Farmácia</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Bradesco Expresso -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 rounded-[32px] border border-outline-variant hover:border-primary transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="relative z-10 space-y-6">
+<div class="w-20 h-20 bg-primary-fixed text-on-primary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">payments</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Ponto Bradesco Expresso</h3>
+<p class="text-on-surface-variant text-body-lg">Realize pagamentos, saques e depósitos com conveniência e segurança sem filas de banco.</p>
+</div>
+<ul class="space-y-3 font-label-bold text-label-bold text-primary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Pagamento de boletos</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Saques e Depósitos</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Consulta de saldo</li>
+</ul>
+</div>
+</div>
+<!-- Aferição de Pressão -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 rounded-[32px] border border-outline-variant hover:border-secondary transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-secondary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="relative z-10 space-y-6">
+<div class="w-16 h-16 bg-secondary-fixed text-on-secondary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">monitor_heart</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Aferição de Pressão Gratuita</h3>
+<p class="text-on-surface-variant text-body-lg">Monitore sua saúde cardiovascular conosco. Profissionais capacitados prontos para te atender.</p>
+</div>
+<ul class="space-y-3 font-label-bold text-label-bold text-secondary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Acompanhamento regular</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Orientação farmacêutica</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Registro de histórico</li>
+</ul>
+</div>
+</div>
+<!-- Verificação de Glicemia -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 rounded-[32px] border border-outline-variant hover:border-primary transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="relative z-10 space-y-6">
+<div class="w-16 h-16 bg-primary-fixed text-on-primary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">bloodtype</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Verificação de Glicemia Capilar</h3>
+<p class="text-on-surface-variant text-body-lg">Acompanhamento de níveis de glicose com rapidez e precisão. Jejum recomendado de 8h. Agende pelo WhatsApp.</p>
+</div>
+<ul class="space-y-3 font-label-bold text-label-bold text-primary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Resultados imediatos</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Equipamentos calibrados</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Orientação profissional</li>
+</ul>
+</div>
+</div>
+<!-- Atendimento Farmacêutico -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 rounded-[32px] border border-outline-variant hover:border-secondary transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-secondary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="relative z-10 space-y-6">
+<div class="w-16 h-16 bg-secondary-fixed text-on-secondary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">medical_services</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Atendimento Farmacêutico</h3>
+<p class="text-on-surface-variant text-body-lg">Receba atenção especializada para o seu tratamento. Nossa equipe está pronta para oferecer o suporte que você precisa.</p>
+</div>
+<ul class="space-y-3 font-label-bold text-label-bold text-secondary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Orientação personalizada</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Revisão de medicação</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">check_circle</span> Esclarecimento de dúvidas</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Info & Location Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="container-custom px-5 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5 space-y-8">
+<div>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface mb-6">Estamos aqui para você</h2>
+<p class="text-body-lg text-on-surface-variant">Localizada no centro de Soure, a Medical Farma é o seu porto seguro para cuidados com a saúde.</p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-start gap-5 p-6 bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/30">
+<div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface">Horário de Funcionamento</h4>
+<p class="text-body-md text-on-surface-variant mt-1">Seg a Sáb: 08h - 23h</p>
+<p class="text-body-md text-on-surface-variant">Dom e Feriados: 08h - 22h</p>
+</div>
+</div>
+<div class="flex items-start gap-5 p-6 bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/30">
+<div class="w-12 h-12 rounded-full bg-secondary/10 text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface">Nosso Endereço</h4>
+<p class="text-body-md text-on-surface-variant mt-1">Quarta Rua entre Tv. 19 e Tv. 20</p>
+<p class="text-body-md text-on-surface-variant">Centro de Soure-PA</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 h-[360px] md:h-[430px] rounded-[32px] overflow-hidden shadow-2xl relative group border-4 border-white">
+<iframe
+class="w-full h-full"
+loading="lazy"
+allowfullscreen=""
+referrerpolicy="no-referrer-when-downgrade"
+src="https://www.google.com/maps?q=Farmácia+Medical+Farma+Soure&output=embed">
+</iframe>
+<div class="absolute bottom-5 left-5 right-5 bg-white/90 backdrop-blur rounded-2xl p-4 shadow-lg flex flex-col md:flex-row items-center justify-between gap-3">
+<div>
+<p class="font-bold text-primary">📍 Medical Farma</p>
+<p class="text-sm text-on-surface-variant">Centro de Soure - PA</p>
+</div>
+<a class="bg-primary text-white px-5 py-3 rounded-full font-bold hover:scale-105 transition" href="https://www.google.com/maps/place/Farm%C3%A1cia+Medical+Farma+Soure/@-0.7230357,-48.519533" target="_blank">
+Abrir rota
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="py-20 bg-primary text-white">
+<div class="container-custom px-5 md:px-12 text-center">
+<div class="text-5xl mb-4">⭐⭐⭐⭐⭐</div>
+<h2 class="text-4xl font-bold mb-4">Farmácia 5 Estrelas em Soure</h2>
+<p class="text-xl max-w-3xl mx-auto">Clientes elogiam nosso atendimento, rapidez na entrega e compromisso com a saúde.</p>
+<div class="mt-8">
+<a href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido.?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="bg-[#25D366] px-12 py-5 rounded-2xl text-lg shadow-2xl font-bold inline-block whatsapp-btn">Pedir Agora pelo WhatsApp</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+
+<footer id="contato" class="bg-surface-container-low border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-5 md:px-12 py-12 container-custom">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<img alt="Medical Farma Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoZh4pBWDHjiV2MZk5NvKBpveozZWHQvBOm9MKrz1zW3HA413qCWV3cwYPhPKGE4xeU3Xl4NWGG7EWffKt1OasgKuTpxrLgAM3ZOqqV4mgnqOGUniMCxFJ_Znr_d4NG6JkDFY_DNv8o642mtPsJMqA7Yop4F4WBqcW0pNudB4CaxmIWJv5IEdlXMb1ZqZpiWIzM8TIKjGxX5_OSLsrLoeIRnuzgglffSxK1rt_CQkePhRC9KmVuENcKWwXWt4zcJxWXC96ahwLGfI">
+<span class="font-headline-md text-headline-md font-bold text-primary">Medical Farma</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md">
+                    Sua saúde é nossa prioridade número um. Atendimento ético e produtos de qualidade garantida em Soure.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all overflow-hidden" href="https://www.facebook.com/farmaciamedicalfarma" target="_blank"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9j9qiTAnoo6MEAALmddVYFidlRK2nYUDAcZtmqC2WafnCaUFn08x2yD_dIh9IPheLexz_CPlIcfoM9Htu8WTVTe3UpW5lHwO_2c4l-zP0HH9P7XfbB4--9IezxyXsYVYJD6Lt6DjdYXdAqjFnG21sD1ZlLy8QtL2EPRT3W4yBTyJY3nBrTw-iI5JEA8VJlqP45AVhS5rdMz361RjKOh39bNSEW28VhWWprLpI_FShIImr8y81bDRXElzKojz95fzryKtMUA-kJXo" alt="Facebook" class="w-6 h-6 object-contain"></a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all overflow-hidden" href="https://www.instagram.com/medicalfarmasoure/" target="_blank"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkQ_S3G-A_gAAgVNxIiaG6XKpti7rkc1z8OovRA4QmOqTInT3y-Jjb6j0itVL5EClGoD7riUIFAlO5AHKRsR_tiIppVzRmkFgyyTLFqoxJP4tQHfaZhWjnXUZ-0OmMyS_lhQjeZVNpDY2aG_AdoaFDqutsXsMQ03o4svDSilNuk9C5sed-07lC5C9cjAkIjuYXt_snZN22Be6a0uj1IEc8pO-Y2wd0bq9Kip9a-xX-LG65_d0jfkShv66MtmnBlFjGkmKI8Hv0hnw" alt="Instagram" class="w-6 h-6 object-contain"></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface mb-6 uppercase tracking-wider">Serviços</h4>
+<ul class="space-y-4">
+<li class="text-on-surface-variant font-body-md text-body-md">Bradesco Expresso</li>
+<li class="text-on-surface-variant font-body-md text-body-md">Aferição de P.A. grátis</li>
+<li class="text-on-surface-variant font-body-md text-body-md">Entrega em Domicílio</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface mb-6 uppercase tracking-wider">Informações</h4>
+<ul class="space-y-4">
+<li class="text-on-surface-variant font-body-md text-body-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">schedule</span> 08:00 - 23:00 (Seg-Sáb)
+</li>
+<li class="text-on-surface-variant font-body-md text-body-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">call</span> (91) 98229-1387
+</li>
+<li class="text-on-surface-variant font-body-md text-body-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span> 4ª Rua, Tv. 19 e Tv. 20, Centro, Soure-PA
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface mb-6 uppercase tracking-wider">WhatsApp</h4>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">Fale agora com nossos atendentes e faça seu pedido!</p>
+<a class="inline-flex items-center gap-3 bg-secondary text-on-secondary px-6 py-3 rounded-xl font-label-bold text-label-bold hover:shadow-lg transition-transform active:scale-95" href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank">
+<svg fill="#FFFFFF" viewBox="0 0 24 24" width="24" height="24" class="w-6 h-6"><path d="M 12.011719 2 C 6.5057187 2 2.0234844 6.478375 2.0214844 11.984375 C 2.0204844 13.744375 2.4814687 15.462563 3.3554688 16.976562 L 2 22 L 7.2324219 20.763672 C 8.6914219 21.559672 10.333859 21.977516 12.005859 21.978516 L 12.009766 21.978516 C 17.514766 21.978516 21.995047 17.499141 21.998047 11.994141 C 22.000047 9.3251406 20.962172 6.8157344 19.076172 4.9277344 C 17.190172 3.0407344 14.683719 2.001 12.011719 2 z M 12.009766 4 C 14.145766 4.001 16.153109 4.8337969 17.662109 6.3417969 C 19.171109 7.8517969 20.000047 9.8581875 19.998047 11.992188 C 19.996047 16.396187 16.413812 19.978516 12.007812 19.978516 C 10.674812 19.977516 9.3544062 19.642812 8.1914062 19.007812 L 7.5175781 18.640625 L 6.7734375 18.816406 L 4.8046875 19.28125 L 5.2851562 17.496094 L 5.5019531 16.695312 L 5.0878906 15.976562 C 4.3898906 14.768562 4.0204844 13.387375 4.0214844 11.984375 C 4.0234844 7.582375 7.6067656 4 12.009766 4 z M 8.4765625 7.375 C 8.3095625 7.375 8.0395469 7.4375 7.8105469 7.6875 C 7.5815469 7.9365 6.9355469 8.5395781 6.9355469 9.7675781 C 6.9355469 10.995578 7.8300781 12.182609 7.9550781 12.349609 C 8.0790781 12.515609 9.68175 15.115234 12.21875 16.115234 C 14.32675 16.946234 14.754891 16.782234 15.212891 16.740234 C 15.670891 16.699234 16.690438 16.137687 16.898438 15.554688 C 17.106437 14.971687 17.106922 14.470187 17.044922 14.367188 C 16.982922 14.263188 16.816406 14.201172 16.566406 14.076172 C 16.317406 13.951172 15.090328 13.348625 14.861328 13.265625 C 14.632328 13.182625 14.464828 13.140625 14.298828 13.390625 C 14.132828 13.640625 13.655766 14.201187 13.509766 14.367188 C 13.363766 14.534188 13.21875 14.556641 12.96875 14.431641 C 12.71875 14.305641 11.914938 14.041406 10.960938 13.191406 C 10.218937 12.530406 9.7182656 11.714844 9.5722656 11.464844 C 9.4272656 11.215844 9.5585938 11.079078 9.6835938 10.955078 C 9.7955938 10.843078 9.9316406 10.663578 10.056641 10.517578 C 10.180641 10.371578 10.223641 10.267562 10.306641 10.101562 C 10.389641 9.9355625 10.347156 9.7890625 10.285156 9.6640625 C 10.223156 9.5390625 9.737625 8.3065 9.515625 7.8125 C 9.328625 7.3975 9.131125 7.3878594 8.953125 7.3808594 C 8.808125 7.3748594 8.6425625 7.375 8.4765625 7.375 z"></path></svg>
+                    Enviar Mensagem
+                </a>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-8">
+<div class="container-custom px-5 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant font-label-sm text-label-sm">
+<span>© 2026 Farmácia Medical Farma. Todos os direitos reservados.</span>
+<div class="flex gap-6">
+<a class="hover:text-primary cursor-pointer">Privacidade</a>
+<a class="hover:text-primary cursor-pointer">Termos de Uso</a>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Mobile Nav Anchor -->
+<a class="whatsapp-float md:hidden fixed bottom-6 right-6 w-16 h-16 bg-[#25D366] text-white rounded-full shadow-2xl flex items-center justify-center z-50 active:scale-90 transition-transform whatsapp-btn" href="https://wa.me/5591982291387?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank">
+<svg fill="#FFFFFF" viewBox="0 0 24 24" width="24" height="24" class="w-8 h-8"><path d="M 12.011719 2 C 6.5057187 2 2.0234844 6.478375 2.0214844 11.984375 C 2.0204844 13.744375 2.4814687 15.462563 3.3554688 16.976562 L 2 22 L 7.2324219 20.763672 C 8.6914219 21.559672 10.333859 21.977516 12.005859 21.978516 L 12.009766 21.978516 C 17.514766 21.978516 21.995047 17.499141 21.998047 11.994141 C 22.000047 9.3251406 20.962172 6.8157344 19.076172 4.9277344 C 17.190172 3.0407344 14.683719 2.001 12.011719 2 z M 12.009766 4 C 14.145766 4.001 16.153109 4.8337969 17.662109 6.3417969 C 19.171109 7.8517969 20.000047 9.8581875 19.998047 11.992188 C 19.996047 16.396187 16.413812 19.978516 12.007812 19.978516 C 10.674812 19.977516 9.3544062 19.642812 8.1914062 19.007812 L 7.5175781 18.640625 L 6.7734375 18.816406 L 4.8046875 19.28125 L 5.2851562 17.496094 L 5.5019531 16.695312 L 5.0878906 15.976562 C 4.3898906 14.768562 4.0204844 13.387375 4.0214844 11.984375 C 4.0234844 7.582375 7.6067656 4 12.009766 4 z M 8.4765625 7.375 C 8.3095625 7.375 8.0395469 7.4375 7.8105469 7.6875 C 7.5815469 7.9365 6.9355469 8.5395781 6.9355469 9.7675781 C 6.9355469 10.995578 7.8300781 12.182609 7.9550781 12.349609 C 8.0790781 12.515609 9.68175 15.115234 12.21875 16.115234 C 14.32675 16.946234 14.754891 16.782234 15.212891 16.740234 C 15.670891 16.699234 16.690438 16.137687 16.898438 15.554688 C 17.106437 14.971687 17.106922 14.470187 17.044922 14.367188 C 16.982922 14.263188 16.816406 14.201172 16.566406 14.076172 C 16.317406 13.951172 15.090328 13.348625 14.861328 13.265625 C 14.632328 13.182625 14.464828 13.140625 14.298828 13.390625 C 14.132828 13.640625 13.655766 14.201187 13.509766 14.367188 C 13.363766 14.534188 13.21875 14.556641 12.96875 14.431641 C 12.71875 14.305641 11.914938 14.041406 10.960938 13.191406 C 10.218937 12.530406 9.7182656 11.714844 9.5722656 11.464844 C 9.4272656 11.215844 9.5585938 11.079078 9.6835938 10.955078 C 9.7955938 10.843078 9.9316406 10.663578 10.056641 10.517578 C 10.180641 10.371578 10.223641 10.267562 10.306641 10.101562 C 10.389641 9.9355625 10.347156 9.7890625 10.285156 9.6640625 C 10.223156 9.5390625 9.737625 8.3065 9.515625 7.8125 C 9.328625 7.3975 9.131125 7.3878594 8.953125 7.3808594 C 8.808125 7.3748594 8.6425625 7.375 8.4765625 7.375 z"></path></svg>
+</a>
+
+<script>
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#' || href === '') return;
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
